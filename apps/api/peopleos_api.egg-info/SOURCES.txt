@@ -1,0 +1,6 @@
+pyproject.toml
+peopleos_api.egg-info/PKG-INFO
+peopleos_api.egg-info/SOURCES.txt
+peopleos_api.egg-info/dependency_links.txt
+peopleos_api.egg-info/requires.txt
+peopleos_api.egg-info/top_level.txt
